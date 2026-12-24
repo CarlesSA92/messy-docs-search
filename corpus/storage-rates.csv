@@ -1,0 +1,7 @@
+almacen,pais,moneda,aplica_a,tarifa_m3_mes,nota
+Los Ángeles,Estados Unidos,USD,Primeros 30 días de un producto nuevo en inventario,0,Periodo de gracia
+Los Ángeles,Estados Unidos,USD,Inventario con movimiento después del periodo de gracia,18,Tarifa estándar por metro cúbico al mes
+Los Ángeles,Estados Unidos,USD,Más de 180 días sin movimiento (desde el día 181),150% sobre la tarifa estándar,Inventario de larga duración
+Zaragoza,España,EUR,Primeros 30 días de un producto nuevo en inventario,0,Periodo de gracia
+Zaragoza,España,EUR,Inventario con movimiento después del periodo de gracia,16,Tarifa estándar por metro cúbico al mes
+Zaragoza,España,EUR,Más de 180 días sin movimiento (desde el día 181),150% sobre la tarifa estándar,Inventario de larga duración
