@@ -51,3 +51,5 @@ Prueba: si el corpus incorporara códigos, añadiría preguntas exact con códig
 2. RRF premia la coincidencia, no la fuerza. En q09, 15 chunks con palabras genéricas ("cliente", "España") suman dos votos y adelantan al chunk correcto, que solo encuentra la densa.
 3. Con estos datos, la densa gana: MRR 0,924 frente a 0,894 de la híbrida. La híbrida solo ayuda en nombres literales (q05) y en el boletín (q20). La uso para la respuesta, y cambiaría a la híbrida si el corpus tuviera códigos.
 4. Ningún umbral de coseno separa lo que tiene respuesta de lo que no: q24, sin respuesta, saca 0,43; q05, con respuesta, 0,364.
+
+"Con más preguntas, el proveedor devolvió alguna respuesta vacía y mi código se rompía. Lo cambié para que una salida vacía cuente como 'no lo sé', nunca como un error ni como una respuesta inventada, y registro el finish_reason para saber por qué pasó"

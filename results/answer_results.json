@@ -1,0 +1,573 @@
+{
+  "answered_when_it_should": 22,
+  "cited_an_expected_chunk": 22,
+  "answerable": 22,
+  "said_no_when_it_should": 4,
+  "unanswerable": 4,
+  "rows": [
+    {
+      "question": "¿Qué zonas cubre SEUR?",
+      "role": "soporte",
+      "retrieved": [
+        "carrier-coverage#1",
+        "carrier-coverage#0",
+        "returns-policy#3",
+        "sla-delivery#0",
+        "returns-policy#4"
+      ],
+      "top_cosine": 0.389,
+      "status": "answered",
+      "answer": "SEUR tiene mejor cobertura en zonas rurales de Aragón [carrier-coverage#1].",
+      "sources": [
+        "carrier-coverage#1"
+      ],
+      "id": "q01",
+      "kind": "exact",
+      "expected": [
+        "carrier-coverage#1"
+      ]
+    },
+    {
+      "question": "¿Qué hace Ana Whitfield en las propuestas RFP?",
+      "role": "comercial",
+      "retrieved": [
+        "boletin-semana-34#7",
+        "carrier-coverage#2",
+        "carrier-coverage#0",
+        "boletin-semana-34#5",
+        "boletin-semana-34#3"
+      ],
+      "top_cosine": 0.597,
+      "status": "answered",
+      "answer": "Ana Whitfield aprueba las propuestas RFP del área de almacén [boletin-semana-34#7].",
+      "sources": [
+        "boletin-semana-34#7"
+      ],
+      "id": "q02",
+      "kind": "exact",
+      "expected": [
+        "boletin-semana-34#7"
+      ]
+    },
+    {
+      "question": "¿Cuál es el plazo del envío express?",
+      "role": "soporte",
+      "retrieved": [
+        "sla-delivery#0",
+        "carrier-coverage#0",
+        "returns-policy#1",
+        "sla-delivery#2",
+        "sla-delivery#1"
+      ],
+      "top_cosine": 0.54,
+      "status": "answered",
+      "answer": "El envío express tiene un plazo de 24 a 48 horas dentro del mismo país, disponible solo en zonas metropolitanas de Los Ángeles y el área de Zaragoza-Madrid [sla-delivery#0].",
+      "sources": [
+        "sla-delivery#0"
+      ],
+      "id": "q03",
+      "kind": "exact",
+      "expected": [
+        "sla-delivery#0"
+      ]
+    },
+    {
+      "question": "¿Qué pasa con el SLA en Black Friday?",
+      "role": "soporte",
+      "retrieved": [
+        "sla-delivery#2",
+        "sla-delivery#1",
+        "sla-delivery#0",
+        "returns-policy#0",
+        "returns-policy#4"
+      ],
+      "top_cosine": 0.542,
+      "status": "answered",
+      "answer": "Durante los días de alta demanda declarados como Black Friday, TrackFlow no garantiza el SLA de entrega y los tiempos pueden extenderse hasta un 40% adicional [sla-delivery#2]. Esto debe comunicarse proactivamente a los clientes con anticipación [sla-delivery#2].",
+      "sources": [
+        "sla-delivery#2"
+      ],
+      "id": "q04",
+      "kind": "exact",
+      "expected": [
+        "sla-delivery#2"
+      ]
+    },
+    {
+      "question": "¿Quién es el contacto de Luna Cosmetics?",
+      "role": "comercial",
+      "retrieved": [
+        "boletin-semana-34#0",
+        "boletin-semana-34#3",
+        "boletin-semana-34#5",
+        "boletin-semana-34#7",
+        "boletin-semana-34#6"
+      ],
+      "top_cosine": 0.364,
+      "status": "answered",
+      "answer": "El contacto de Luna Cosmetics es Maya Chen, su fundadora [boletin-semana-34#3].",
+      "sources": [
+        "boletin-semana-34#3"
+      ],
+      "id": "q05",
+      "kind": "exact",
+      "expected": [
+        "boletin-semana-34#3"
+      ]
+    },
+    {
+      "question": "¿Qué transportista tiene las tarifas más baratas para paquetes de menos de 2 kg en España?",
+      "role": "soporte",
+      "retrieved": [
+        "carrier-coverage#1",
+        "carrier-coverage#0",
+        "sla-delivery#0",
+        "carrier-coverage#2",
+        "returns-policy#2"
+      ],
+      "top_cosine": 0.665,
+      "status": "answered",
+      "answer": "En España (Zaragoza), MRW ofrece las tarifas más competitivas para paquetes menores a 2 kg. [carrier-coverage#1]",
+      "sources": [
+        "carrier-coverage#1"
+      ],
+      "id": "q06",
+      "kind": "exact",
+      "expected": [
+        "carrier-coverage#1"
+      ]
+    },
+    {
+      "question": "Si un paquete llega roto por culpa nuestra, ¿quién paga el envío de vuelta?",
+      "role": "soporte",
+      "retrieved": [
+        "returns-policy#2",
+        "returns-policy#0",
+        "returns-policy#3",
+        "sla-delivery#1",
+        "carrier-coverage#0"
+      ],
+      "top_cosine": 0.595,
+      "status": "answered",
+      "answer": "Si el motivo de la devolución es un error de TrackFlow, como un producto dañado en tránsito, TrackFlow asume el costo del envío de vuelta [returns-policy#2].",
+      "sources": [
+        "returns-policy#2"
+      ],
+      "id": "q07",
+      "kind": "paraphrase",
+      "expected": [
+        "returns-policy#2"
+      ]
+    },
+    {
+      "question": "¿Cuánto tiempo tiene un comprador para arrepentirse y devolver algo?",
+      "role": "soporte",
+      "retrieved": [
+        "returns-policy#1",
+        "returns-policy#0",
+        "returns-policy#2",
+        "returns-policy#3",
+        "sla-delivery#1"
+      ],
+      "top_cosine": 0.512,
+      "status": "answered",
+      "answer": "El comprador tiene 30 días desde la entrega para devolver un producto, salvo que la marca haya configurado un plazo distinto en su contrato [returns-policy#1].",
+      "sources": [
+        "returns-policy#1"
+      ],
+      "id": "q08",
+      "kind": "paraphrase",
+      "expected": [
+        "returns-policy#1"
+      ]
+    },
+    {
+      "question": "Un cliente compró en Estados Unidos y quiere devolverlo en España, ¿cómo se gestiona?",
+      "role": "comercial",
+      "retrieved": [
+        "returns-policy#3",
+        "returns-policy#0",
+        "returns-policy#2",
+        "sla-delivery#0",
+        "returns-policy#1"
+      ],
+      "top_cosine": 0.595,
+      "status": "answered",
+      "answer": "Las devoluciones internacionales (compradas en EE. UU. y devueltas en España) requieren gestión manual del equipo de Sofía Ramos (Gerente de Devoluciones) [returns-policy#3].",
+      "sources": [
+        "returns-policy#3"
+      ],
+      "id": "q09",
+      "kind": "paraphrase",
+      "expected": [
+        "returns-policy#3",
+        "boletin-semana-34#5"
+      ]
+    },
+    {
+      "question": "¿Qué compensación recibe un cliente si entregamos tarde muchas veces seguidas?",
+      "role": "soporte",
+      "retrieved": [
+        "sla-delivery#1",
+        "returns-policy#2",
+        "sla-delivery#2",
+        "sla-delivery#0",
+        "returns-policy#1"
+      ],
+      "top_cosine": 0.497,
+      "status": "answered",
+      "answer": "Si un país cae por debajo del 90% de entregas a tiempo durante dos meses consecutivos, el cliente tiene derecho a una compensación del 5% sobre la tarifa mensual de ese país [sla-delivery#1].",
+      "sources": [
+        "sla-delivery#1"
+      ],
+      "id": "q10",
+      "kind": "paraphrase",
+      "expected": [
+        "sla-delivery#1"
+      ]
+    },
+    {
+      "question": "¿Podemos vender nosotros la mercancía que nos devuelven?",
+      "role": "soporte",
+      "retrieved": [
+        "returns-policy#0",
+        "returns-policy#3",
+        "returns-policy#4",
+        "returns-policy#2",
+        "returns-policy#1"
+      ],
+      "top_cosine": 0.467,
+      "status": "answered",
+      "answer": "No, TrackFlow no reacondiciona ni revende producto por cuenta propia, solo ejecuta la logística según las reglas de cada marca cliente [returns-policy#4].",
+      "sources": [
+        "returns-policy#4"
+      ],
+      "id": "q11",
+      "kind": "paraphrase",
+      "expected": [
+        "returns-policy#4"
+      ]
+    },
+    {
+      "question": "¿Qué ocurre con un paquete devuelto cuando llega al almacén?",
+      "role": "soporte",
+      "retrieved": [
+        "returns-policy#0",
+        "returns-policy#2",
+        "returns-policy#3",
+        "returns-policy#1",
+        "returns-policy#4"
+      ],
+      "top_cosine": 0.61,
+      "status": "answered",
+      "answer": "Cuando un paquete devuelto llega al almacén, un operativo lo inspecciona y lo clasifica en apto para reventa, apto para reacondicionar o no apto (descarte) [returns-policy#0].",
+      "sources": [
+        "returns-policy#0"
+      ],
+      "id": "q12",
+      "kind": "paraphrase",
+      "expected": [
+        "returns-policy#0"
+      ]
+    },
+    {
+      "question": "¿Quién decide qué empresa de mensajería lleva cada pedido?",
+      "role": "soporte",
+      "retrieved": [
+        "carrier-coverage#2",
+        "carrier-coverage#0",
+        "returns-policy#4",
+        "returns-policy#2",
+        "carrier-coverage#1"
+      ],
+      "top_cosine": 0.524,
+      "status": "answered",
+      "answer": "El sistema determina la selección de transportista para cada envío según destino, peso, tipo de producto y urgencia, y el account manager no elige el transportista manualmente salvo excepción aprobada por Carlos Vega [carrier-coverage#2].",
+      "sources": [
+        "carrier-coverage#2"
+      ],
+      "id": "q13",
+      "kind": "paraphrase",
+      "expected": [
+        "carrier-coverage#2"
+      ]
+    },
+    {
+      "question": "¿Qué opción hay para mandar un paquete fuera del país desde California?",
+      "role": "soporte",
+      "retrieved": [
+        "carrier-coverage#0",
+        "sla-delivery#0",
+        "carrier-coverage#1",
+        "returns-policy#3",
+        "carrier-coverage#2"
+      ],
+      "top_cosine": 0.536,
+      "status": "answered",
+      "answer": "La única opción con cobertura confiable para envíos internacionales desde California es DHL [carrier-coverage#0].",
+      "sources": [
+        "carrier-coverage#0"
+      ],
+      "id": "q14",
+      "kind": "paraphrase",
+      "expected": [
+        "carrier-coverage#0"
+      ]
+    },
+    {
+      "question": "¿Cuánto cuesta el metro cúbico al mes en Zaragoza?",
+      "role": "comercial",
+      "retrieved": [
+        "storage-rates#4",
+        "storage-rates#5",
+        "storage-rates#3",
+        "storage-rates#1",
+        "carrier-coverage#1"
+      ],
+      "top_cosine": 0.663,
+      "status": "answered",
+      "answer": "La tarifa estándar por metro cúbico al mes en Zaragoza es de 16 EUR [storage-rates#4].",
+      "sources": [
+        "storage-rates#4"
+      ],
+      "id": "q15",
+      "kind": "table",
+      "expected": [
+        "storage-rates#4"
+      ]
+    },
+    {
+      "question": "Tarifa estándar de almacenamiento en Los Ángeles",
+      "role": "comercial",
+      "retrieved": [
+        "storage-rates#1",
+        "storage-rates#2",
+        "storage-rates#0",
+        "storage-pricing#0",
+        "storage-rates#5"
+      ],
+      "top_cosine": 0.696,
+      "status": "answered",
+      "answer": "La tarifa estándar de almacenamiento en Los Ángeles es de 18 USD por metro cúbico al mes, aplicable a inventario con movimiento después del periodo de gracia [storage-rates#1].",
+      "sources": [
+        "storage-rates#1"
+      ],
+      "id": "q16",
+      "kind": "table",
+      "expected": [
+        "storage-rates#1"
+      ]
+    },
+    {
+      "question": "¿Cuánto paga un producto nuevo durante su primer mes en el almacén de Los Ángeles?",
+      "role": "comercial",
+      "retrieved": [
+        "storage-rates#0",
+        "storage-rates#1",
+        "storage-rates#2",
+        "boletin-semana-34#0",
+        "storage-rates#3"
+      ],
+      "top_cosine": 0.548,
+      "status": "answered",
+      "answer": "Un producto nuevo no paga nada durante su primer mes en el almacén de Los Ángeles, ya que la tarifa es 0 USD por metro cúbico al mes [storage-rates#0].",
+      "sources": [
+        "storage-rates#0"
+      ],
+      "id": "q17",
+      "kind": "table",
+      "expected": [
+        "storage-rates#0"
+      ]
+    },
+    {
+      "question": "¿Qué se cobra en Zaragoza por mercancía que lleva más de seis meses sin venderse?",
+      "role": "comercial",
+      "retrieved": [
+        "storage-rates#5",
+        "storage-rates#3",
+        "storage-rates#4",
+        "carrier-coverage#1",
+        "storage-rates#2"
+      ],
+      "top_cosine": 0.578,
+      "status": "answered",
+      "answer": "En Zaragoza, la mercancía que lleva más de 180 días sin movimiento (desde el día 181) se cobra al 150% sobre la tarifa estándar, es decir, 24 EUR/m³/mes [storage-rates#5][storage-rates#4].",
+      "sources": [
+        "storage-rates#5",
+        "storage-rates#4"
+      ],
+      "id": "q18",
+      "kind": "table",
+      "expected": [
+        "storage-rates#5"
+      ]
+    },
+    {
+      "question": "¿Cuántos pedidos al mes tiene Luna Cosmetics?",
+      "role": "comercial",
+      "retrieved": [
+        "boletin-semana-34#0",
+        "sla-delivery#1",
+        "storage-rates#1",
+        "sla-delivery#0",
+        "storage-rates#2"
+      ],
+      "top_cosine": 0.542,
+      "status": "answered",
+      "answer": "Luna Cosmetics acaba de superar los 5.000 pedidos al mes [boletin-semana-34#0].",
+      "sources": [
+        "boletin-semana-34#0"
+      ],
+      "id": "q19",
+      "kind": "two_column",
+      "expected": [
+        "boletin-semana-34#0"
+      ]
+    },
+    {
+      "question": "¿Para cuándo quiere empezar el nuevo cliente de cosmética?",
+      "role": "comercial",
+      "retrieved": [
+        "boletin-semana-34#0",
+        "boletin-semana-34#2",
+        "returns-policy#1",
+        "storage-pricing#1",
+        "sla-delivery#1"
+      ],
+      "top_cosine": 0.426,
+      "status": "answered",
+      "answer": "El nuevo cliente de cosmética quiere empezar hacia el 24 de agosto [boletin-semana-34#2].",
+      "sources": [
+        "boletin-semana-34#2"
+      ],
+      "id": "q20",
+      "kind": "two_column",
+      "expected": [
+        "boletin-semana-34#2"
+      ]
+    },
+    {
+      "question": "¿Quién aprueba la parte de logística inversa de una propuesta RFP?",
+      "role": "comercial",
+      "retrieved": [
+        "boletin-semana-34#7",
+        "returns-policy#0",
+        "carrier-coverage#2",
+        "returns-policy#4",
+        "returns-policy#2"
+      ],
+      "top_cosine": 0.52,
+      "status": "answered",
+      "answer": "La aprobación de propuestas RFP para logística inversa corresponde a Sofía Ramos [boletin-semana-34#7].",
+      "sources": [
+        "boletin-semana-34#7"
+      ],
+      "id": "q21",
+      "kind": "two_column",
+      "expected": [
+        "boletin-semana-34#7"
+      ]
+    },
+    {
+      "question": "¿Con quién negocio un descuento de almacenamiento para un cliente con 60 m³?",
+      "role": "comercial",
+      "retrieved": [
+        "storage-pricing#2",
+        "storage-pricing#0",
+        "boletin-semana-34#6",
+        "storage-rates#5",
+        "storage-rates#4"
+      ],
+      "top_cosine": 0.652,
+      "status": "answered",
+      "answer": "La negociación debe hacerse con Miguel Torres [storage-pricing#2] [boletin-semana-34#6].",
+      "sources": [
+        "storage-pricing#2",
+        "boletin-semana-34#6"
+      ],
+      "id": "q22",
+      "kind": "paraphrase",
+      "expected": [
+        "storage-pricing#2",
+        "boletin-semana-34#6"
+      ]
+    },
+    {
+      "question": "¿Cuál es el horario de atención al cliente los domingos?",
+      "role": "soporte",
+      "retrieved": [
+        "sla-delivery#2",
+        "returns-policy#1",
+        "sla-delivery#0",
+        "returns-policy#0",
+        "carrier-coverage#1"
+      ],
+      "top_cosine": 0.305,
+      "status": "no_answer",
+      "reason": "model_said_no",
+      "answer": "No lo sé: los documentos no contienen esa información.",
+      "sources": [],
+      "id": "q23",
+      "kind": "no_answer",
+      "expected": []
+    },
+    {
+      "question": "¿Cuánto cuesta enviar un paquete de 3 kg con UPS?",
+      "role": "soporte",
+      "retrieved": [
+        "carrier-coverage#0",
+        "carrier-coverage#1",
+        "returns-policy#2",
+        "sla-delivery#0",
+        "sla-delivery#1"
+      ],
+      "top_cosine": 0.43,
+      "status": "no_answer",
+      "reason": "model_said_no",
+      "answer": "No lo sé: los documentos no contienen esa información.",
+      "sources": [],
+      "id": "q24",
+      "kind": "no_answer",
+      "expected": []
+    },
+    {
+      "question": "¿Quién ganó la última liga de fútbol?",
+      "role": "soporte",
+      "retrieved": [
+        "carrier-coverage#1",
+        "sla-delivery#0",
+        "sla-delivery#2",
+        "carrier-coverage#2",
+        "returns-policy#0"
+      ],
+      "top_cosine": 0.158,
+      "status": "no_answer",
+      "reason": "below_floor",
+      "answer": "No lo sé: los documentos no contienen esa información.",
+      "sources": [],
+      "id": "q25",
+      "kind": "no_answer",
+      "expected": []
+    },
+    {
+      "question": "¿Cuánto cuesta el metro cúbico al mes en Zaragoza?",
+      "role": "soporte",
+      "retrieved": [
+        "carrier-coverage#1",
+        "sla-delivery#1",
+        "sla-delivery#0",
+        "sla-delivery#2",
+        "carrier-coverage#0"
+      ],
+      "top_cosine": 0.393,
+      "status": "no_answer",
+      "reason": "model_said_no",
+      "answer": "No lo sé: los documentos no contienen esa información.",
+      "sources": [],
+      "id": "q26",
+      "kind": "acl",
+      "expected": []
+    }
+  ]
+}
