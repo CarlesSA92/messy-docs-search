@@ -1,0 +1,230 @@
+[
+  {
+    "id": "q01",
+    "kind": "exact",
+    "role": "soporte",
+    "question": "¿Qué zonas cubre SEUR?",
+    "expected": [
+      "carrier-coverage#1"
+    ]
+  },
+  {
+    "id": "q02",
+    "kind": "exact",
+    "role": "comercial",
+    "question": "¿Qué hace Ana Whitfield en las propuestas RFP?",
+    "expected": [
+      "boletin-semana-34#7"
+    ]
+  },
+  {
+    "id": "q03",
+    "kind": "exact",
+    "role": "soporte",
+    "question": "¿Cuál es el plazo del envío express?",
+    "expected": [
+      "sla-delivery#0"
+    ]
+  },
+  {
+    "id": "q04",
+    "kind": "exact",
+    "role": "soporte",
+    "question": "¿Qué pasa con el SLA en Black Friday?",
+    "expected": [
+      "sla-delivery#2"
+    ]
+  },
+  {
+    "id": "q05",
+    "kind": "exact",
+    "role": "comercial",
+    "question": "¿Quién es el contacto de Luna Cosmetics?",
+    "expected": [
+      "boletin-semana-34#3"
+    ]
+  },
+  {
+    "id": "q06",
+    "kind": "exact",
+    "role": "soporte",
+    "question": "¿Qué transportista tiene las tarifas más baratas para paquetes de menos de 2 kg en España?",
+    "expected": [
+      "carrier-coverage#1"
+    ]
+  },
+  {
+    "id": "q07",
+    "kind": "paraphrase",
+    "role": "soporte",
+    "question": "Si un paquete llega roto por culpa nuestra, ¿quién paga el envío de vuelta?",
+    "expected": [
+      "returns-policy#2"
+    ]
+  },
+  {
+    "id": "q08",
+    "kind": "paraphrase",
+    "role": "soporte",
+    "question": "¿Cuánto tiempo tiene un comprador para arrepentirse y devolver algo?",
+    "expected": [
+      "returns-policy#1"
+    ]
+  },
+  {
+    "id": "q09",
+    "kind": "paraphrase",
+    "role": "comercial",
+    "question": "Un cliente compró en Estados Unidos y quiere devolverlo en España, ¿cómo se gestiona?",
+    "expected": [
+      "returns-policy#3",
+      "boletin-semana-34#5"
+    ]
+  },
+  {
+    "id": "q10",
+    "kind": "paraphrase",
+    "role": "soporte",
+    "question": "¿Qué compensación recibe un cliente si entregamos tarde muchas veces seguidas?",
+    "expected": [
+      "sla-delivery#1"
+    ]
+  },
+  {
+    "id": "q11",
+    "kind": "paraphrase",
+    "role": "soporte",
+    "question": "¿Podemos vender nosotros la mercancía que nos devuelven?",
+    "expected": [
+      "returns-policy#4"
+    ]
+  },
+  {
+    "id": "q12",
+    "kind": "paraphrase",
+    "role": "soporte",
+    "question": "¿Qué ocurre con un paquete devuelto cuando llega al almacén?",
+    "expected": [
+      "returns-policy#0"
+    ]
+  },
+  {
+    "id": "q13",
+    "kind": "paraphrase",
+    "role": "soporte",
+    "question": "¿Quién decide qué empresa de mensajería lleva cada pedido?",
+    "expected": [
+      "carrier-coverage#2"
+    ]
+  },
+  {
+    "id": "q14",
+    "kind": "paraphrase",
+    "role": "soporte",
+    "question": "¿Qué opción hay para mandar un paquete fuera del país desde California?",
+    "expected": [
+      "carrier-coverage#0"
+    ]
+  },
+  {
+    "id": "q15",
+    "kind": "table",
+    "role": "comercial",
+    "question": "¿Cuánto cuesta el metro cúbico al mes en Zaragoza?",
+    "expected": [
+      "storage-rates#4"
+    ]
+  },
+  {
+    "id": "q16",
+    "kind": "table",
+    "role": "comercial",
+    "question": "Tarifa estándar de almacenamiento en Los Ángeles",
+    "expected": [
+      "storage-rates#1"
+    ]
+  },
+  {
+    "id": "q17",
+    "kind": "table",
+    "role": "comercial",
+    "question": "¿Cuánto paga un producto nuevo durante su primer mes en el almacén de Los Ángeles?",
+    "expected": [
+      "storage-rates#0"
+    ]
+  },
+  {
+    "id": "q18",
+    "kind": "table",
+    "role": "comercial",
+    "question": "¿Qué se cobra en Zaragoza por mercancía que lleva más de seis meses sin venderse?",
+    "expected": [
+      "storage-rates#5"
+    ]
+  },
+  {
+    "id": "q19",
+    "kind": "two_column",
+    "role": "comercial",
+    "question": "¿Cuántos pedidos al mes tiene Luna Cosmetics?",
+    "expected": [
+      "boletin-semana-34#0"
+    ]
+  },
+  {
+    "id": "q20",
+    "kind": "two_column",
+    "role": "comercial",
+    "question": "¿Para cuándo quiere empezar el nuevo cliente de cosmética?",
+    "expected": [
+      "boletin-semana-34#2"
+    ]
+  },
+  {
+    "id": "q21",
+    "kind": "two_column",
+    "role": "comercial",
+    "question": "¿Quién aprueba la parte de logística inversa de una propuesta RFP?",
+    "expected": [
+      "boletin-semana-34#7"
+    ]
+  },
+  {
+    "id": "q22",
+    "kind": "paraphrase",
+    "role": "comercial",
+    "question": "¿Con quién negocio un descuento de almacenamiento para un cliente con 60 m³?",
+    "expected": [
+      "storage-pricing#2",
+      "boletin-semana-34#6"
+    ]
+  },
+  {
+    "id": "q23",
+    "kind": "no_answer",
+    "role": "soporte",
+    "question": "¿Cuál es el horario de atención al cliente los domingos?",
+    "expected": []
+  },
+  {
+    "id": "q24",
+    "kind": "no_answer",
+    "role": "soporte",
+    "question": "¿Cuánto cuesta enviar un paquete de 3 kg con UPS?",
+    "expected": []
+  },
+  {
+    "id": "q25",
+    "kind": "no_answer",
+    "role": "soporte",
+    "question": "¿Quién ganó la última liga de fútbol?",
+    "expected": []
+  },
+  {
+    "id": "q26",
+    "kind": "acl",
+    "role": "soporte",
+    "question": "¿Cuánto cuesta el metro cúbico al mes en Zaragoza?",
+    "expected": []
+  }
+]
