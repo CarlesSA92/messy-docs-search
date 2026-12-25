@@ -53,3 +53,7 @@ def test_a_role_never_sees_chunks_it_is_not_allowed_to(index):
 def test_the_allowed_role_does_find_the_table_row(index):
     found = [cid for cid, _ in index.hybrid_search("¿Cuánto cuesta el metro cúbico al mes en Zaragoza?", "comercial")]
     assert "storage-rates#4" in found
+
+
+def test_bm25_returns_nothing_when_no_word_matches(index):
+    assert index.bm25_search("xilófono", "comercial") == []

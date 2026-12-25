@@ -3,9 +3,9 @@
   "answerable_questions": 22,
   "overall": {
     "bm25": {
-      "recall@5": 0.909,
-      "mrr": 0.864,
-      "precision@5": 0.191
+      "recall@5": 0.864,
+      "mrr": 0.818,
+      "precision@5": 0.182
     },
     "dense": {
       "recall@5": 0.977,
@@ -14,7 +14,7 @@
     },
     "hybrid": {
       "recall@5": 0.955,
-      "mrr": 0.92,
+      "mrr": 0.894,
       "precision@5": 0.2
     }
   },
@@ -38,9 +38,9 @@
     },
     "paraphrase": {
       "bm25": {
-        "recall@5": 0.778,
-        "mrr": 0.722,
-        "precision@5": 0.178
+        "recall@5": 0.667,
+        "mrr": 0.611,
+        "precision@5": 0.156
       },
       "dense": {
         "recall@5": 0.944,
@@ -49,7 +49,7 @@
       },
       "hybrid": {
         "recall@5": 0.889,
-        "mrr": 0.806,
+        "mrr": 0.741,
         "precision@5": 0.2
       }
     },
@@ -289,7 +289,7 @@
         "recall": 0.0,
         "precision": 0.0,
         "rr": 0.0,
-        "first_hit": 11
+        "first_hit": null
       },
       "dense": {
         "recall": 1.0,
@@ -300,8 +300,8 @@
       "hybrid": {
         "recall": 1.0,
         "precision": 0.2,
-        "rr": 0.25,
-        "first_hit": 4
+        "rr": 0.3333333333333333,
+        "first_hit": 3
       }
     },
     {
@@ -313,7 +313,7 @@
         "recall": 0.0,
         "precision": 0.0,
         "rr": 0.0,
-        "first_hit": 22
+        "first_hit": null
       },
       "dense": {
         "recall": 0.5,
@@ -358,10 +358,10 @@
       "question": "¿Podemos vender nosotros la mercancía que nos devuelven?",
       "top_cosine": 0.467,
       "bm25": {
-        "recall": 1.0,
-        "precision": 0.2,
-        "rr": 1.0,
-        "first_hit": 1
+        "recall": 0.0,
+        "precision": 0.0,
+        "rr": 0.0,
+        "first_hit": null
       },
       "dense": {
         "recall": 1.0,
@@ -372,8 +372,8 @@
       "hybrid": {
         "recall": 1.0,
         "precision": 0.2,
-        "rr": 1.0,
-        "first_hit": 1
+        "rr": 0.3333333333333333,
+        "first_hit": 3
       }
     },
     {

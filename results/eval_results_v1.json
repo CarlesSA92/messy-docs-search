@@ -1,0 +1,644 @@
+{
+  "k": 5,
+  "answerable_questions": 22,
+  "overall": {
+    "bm25": {
+      "recall@5": 0.909,
+      "mrr": 0.864,
+      "precision@5": 0.191
+    },
+    "dense": {
+      "recall@5": 0.977,
+      "mrr": 0.924,
+      "precision@5": 0.209
+    },
+    "hybrid": {
+      "recall@5": 0.955,
+      "mrr": 0.92,
+      "precision@5": 0.2
+    }
+  },
+  "by_kind": {
+    "exact": {
+      "bm25": {
+        "recall@5": 1.0,
+        "mrr": 1.0,
+        "precision@5": 0.2
+      },
+      "dense": {
+        "recall@5": 1.0,
+        "mrr": 0.917,
+        "precision@5": 0.2
+      },
+      "hybrid": {
+        "recall@5": 1.0,
+        "mrr": 1.0,
+        "precision@5": 0.2
+      }
+    },
+    "paraphrase": {
+      "bm25": {
+        "recall@5": 0.778,
+        "mrr": 0.722,
+        "precision@5": 0.178
+      },
+      "dense": {
+        "recall@5": 0.944,
+        "mrr": 0.926,
+        "precision@5": 0.222
+      },
+      "hybrid": {
+        "recall@5": 0.889,
+        "mrr": 0.806,
+        "precision@5": 0.2
+      }
+    },
+    "table": {
+      "bm25": {
+        "recall@5": 1.0,
+        "mrr": 0.875,
+        "precision@5": 0.2
+      },
+      "dense": {
+        "recall@5": 1.0,
+        "mrr": 1.0,
+        "precision@5": 0.2
+      },
+      "hybrid": {
+        "recall@5": 1.0,
+        "mrr": 1.0,
+        "precision@5": 0.2
+      }
+    },
+    "two_column": {
+      "bm25": {
+        "recall@5": 1.0,
+        "mrr": 1.0,
+        "precision@5": 0.2
+      },
+      "dense": {
+        "recall@5": 1.0,
+        "mrr": 0.833,
+        "precision@5": 0.2
+      },
+      "hybrid": {
+        "recall@5": 1.0,
+        "mrr": 1.0,
+        "precision@5": 0.2
+      }
+    }
+  },
+  "permission_leaks": 0,
+  "unanswerable": [
+    {
+      "id": "q23",
+      "kind": "no_answer",
+      "top_cosine": 0.305
+    },
+    {
+      "id": "q24",
+      "kind": "no_answer",
+      "top_cosine": 0.43
+    },
+    {
+      "id": "q25",
+      "kind": "no_answer",
+      "top_cosine": 0.158
+    },
+    {
+      "id": "q26",
+      "kind": "acl",
+      "top_cosine": 0.393
+    }
+  ],
+  "per_question": [
+    {
+      "id": "q01",
+      "kind": "exact",
+      "question": "¿Qué zonas cubre SEUR?",
+      "top_cosine": 0.389,
+      "bm25": {
+        "recall": 1.0,
+        "precision": 0.2,
+        "rr": 1.0,
+        "first_hit": 1
+      },
+      "dense": {
+        "recall": 1.0,
+        "precision": 0.2,
+        "rr": 1.0,
+        "first_hit": 1
+      },
+      "hybrid": {
+        "recall": 1.0,
+        "precision": 0.2,
+        "rr": 1.0,
+        "first_hit": 1
+      }
+    },
+    {
+      "id": "q02",
+      "kind": "exact",
+      "question": "¿Qué hace Ana Whitfield en las propuestas RFP?",
+      "top_cosine": 0.597,
+      "bm25": {
+        "recall": 1.0,
+        "precision": 0.2,
+        "rr": 1.0,
+        "first_hit": 1
+      },
+      "dense": {
+        "recall": 1.0,
+        "precision": 0.2,
+        "rr": 1.0,
+        "first_hit": 1
+      },
+      "hybrid": {
+        "recall": 1.0,
+        "precision": 0.2,
+        "rr": 1.0,
+        "first_hit": 1
+      }
+    },
+    {
+      "id": "q03",
+      "kind": "exact",
+      "question": "¿Cuál es el plazo del envío express?",
+      "top_cosine": 0.54,
+      "bm25": {
+        "recall": 1.0,
+        "precision": 0.2,
+        "rr": 1.0,
+        "first_hit": 1
+      },
+      "dense": {
+        "recall": 1.0,
+        "precision": 0.2,
+        "rr": 1.0,
+        "first_hit": 1
+      },
+      "hybrid": {
+        "recall": 1.0,
+        "precision": 0.2,
+        "rr": 1.0,
+        "first_hit": 1
+      }
+    },
+    {
+      "id": "q04",
+      "kind": "exact",
+      "question": "¿Qué pasa con el SLA en Black Friday?",
+      "top_cosine": 0.542,
+      "bm25": {
+        "recall": 1.0,
+        "precision": 0.2,
+        "rr": 1.0,
+        "first_hit": 1
+      },
+      "dense": {
+        "recall": 1.0,
+        "precision": 0.2,
+        "rr": 1.0,
+        "first_hit": 1
+      },
+      "hybrid": {
+        "recall": 1.0,
+        "precision": 0.2,
+        "rr": 1.0,
+        "first_hit": 1
+      }
+    },
+    {
+      "id": "q05",
+      "kind": "exact",
+      "question": "¿Quién es el contacto de Luna Cosmetics?",
+      "top_cosine": 0.364,
+      "bm25": {
+        "recall": 1.0,
+        "precision": 0.2,
+        "rr": 1.0,
+        "first_hit": 1
+      },
+      "dense": {
+        "recall": 1.0,
+        "precision": 0.2,
+        "rr": 0.5,
+        "first_hit": 2
+      },
+      "hybrid": {
+        "recall": 1.0,
+        "precision": 0.2,
+        "rr": 1.0,
+        "first_hit": 1
+      }
+    },
+    {
+      "id": "q06",
+      "kind": "exact",
+      "question": "¿Qué transportista tiene las tarifas más baratas para paquetes de menos de 2 kg en España?",
+      "top_cosine": 0.665,
+      "bm25": {
+        "recall": 1.0,
+        "precision": 0.2,
+        "rr": 1.0,
+        "first_hit": 1
+      },
+      "dense": {
+        "recall": 1.0,
+        "precision": 0.2,
+        "rr": 1.0,
+        "first_hit": 1
+      },
+      "hybrid": {
+        "recall": 1.0,
+        "precision": 0.2,
+        "rr": 1.0,
+        "first_hit": 1
+      }
+    },
+    {
+      "id": "q07",
+      "kind": "paraphrase",
+      "question": "Si un paquete llega roto por culpa nuestra, ¿quién paga el envío de vuelta?",
+      "top_cosine": 0.595,
+      "bm25": {
+        "recall": 1.0,
+        "precision": 0.2,
+        "rr": 1.0,
+        "first_hit": 1
+      },
+      "dense": {
+        "recall": 1.0,
+        "precision": 0.2,
+        "rr": 1.0,
+        "first_hit": 1
+      },
+      "hybrid": {
+        "recall": 1.0,
+        "precision": 0.2,
+        "rr": 1.0,
+        "first_hit": 1
+      }
+    },
+    {
+      "id": "q08",
+      "kind": "paraphrase",
+      "question": "¿Cuánto tiempo tiene un comprador para arrepentirse y devolver algo?",
+      "top_cosine": 0.512,
+      "bm25": {
+        "recall": 0.0,
+        "precision": 0.0,
+        "rr": 0.0,
+        "first_hit": 11
+      },
+      "dense": {
+        "recall": 1.0,
+        "precision": 0.2,
+        "rr": 1.0,
+        "first_hit": 1
+      },
+      "hybrid": {
+        "recall": 1.0,
+        "precision": 0.2,
+        "rr": 0.25,
+        "first_hit": 4
+      }
+    },
+    {
+      "id": "q09",
+      "kind": "paraphrase",
+      "question": "Un cliente compró en Estados Unidos y quiere devolverlo en España, ¿cómo se gestiona?",
+      "top_cosine": 0.595,
+      "bm25": {
+        "recall": 0.0,
+        "precision": 0.0,
+        "rr": 0.0,
+        "first_hit": 22
+      },
+      "dense": {
+        "recall": 0.5,
+        "precision": 0.2,
+        "rr": 1.0,
+        "first_hit": 1
+      },
+      "hybrid": {
+        "recall": 0.0,
+        "precision": 0.0,
+        "rr": 0.0,
+        "first_hit": 16
+      }
+    },
+    {
+      "id": "q10",
+      "kind": "paraphrase",
+      "question": "¿Qué compensación recibe un cliente si entregamos tarde muchas veces seguidas?",
+      "top_cosine": 0.497,
+      "bm25": {
+        "recall": 1.0,
+        "precision": 0.2,
+        "rr": 1.0,
+        "first_hit": 1
+      },
+      "dense": {
+        "recall": 1.0,
+        "precision": 0.2,
+        "rr": 1.0,
+        "first_hit": 1
+      },
+      "hybrid": {
+        "recall": 1.0,
+        "precision": 0.2,
+        "rr": 1.0,
+        "first_hit": 1
+      }
+    },
+    {
+      "id": "q11",
+      "kind": "paraphrase",
+      "question": "¿Podemos vender nosotros la mercancía que nos devuelven?",
+      "top_cosine": 0.467,
+      "bm25": {
+        "recall": 1.0,
+        "precision": 0.2,
+        "rr": 1.0,
+        "first_hit": 1
+      },
+      "dense": {
+        "recall": 1.0,
+        "precision": 0.2,
+        "rr": 0.3333333333333333,
+        "first_hit": 3
+      },
+      "hybrid": {
+        "recall": 1.0,
+        "precision": 0.2,
+        "rr": 1.0,
+        "first_hit": 1
+      }
+    },
+    {
+      "id": "q12",
+      "kind": "paraphrase",
+      "question": "¿Qué ocurre con un paquete devuelto cuando llega al almacén?",
+      "top_cosine": 0.61,
+      "bm25": {
+        "recall": 1.0,
+        "precision": 0.2,
+        "rr": 1.0,
+        "first_hit": 1
+      },
+      "dense": {
+        "recall": 1.0,
+        "precision": 0.2,
+        "rr": 1.0,
+        "first_hit": 1
+      },
+      "hybrid": {
+        "recall": 1.0,
+        "precision": 0.2,
+        "rr": 1.0,
+        "first_hit": 1
+      }
+    },
+    {
+      "id": "q13",
+      "kind": "paraphrase",
+      "question": "¿Quién decide qué empresa de mensajería lleva cada pedido?",
+      "top_cosine": 0.524,
+      "bm25": {
+        "recall": 1.0,
+        "precision": 0.2,
+        "rr": 0.5,
+        "first_hit": 2
+      },
+      "dense": {
+        "recall": 1.0,
+        "precision": 0.2,
+        "rr": 1.0,
+        "first_hit": 1
+      },
+      "hybrid": {
+        "recall": 1.0,
+        "precision": 0.2,
+        "rr": 1.0,
+        "first_hit": 1
+      }
+    },
+    {
+      "id": "q14",
+      "kind": "paraphrase",
+      "question": "¿Qué opción hay para mandar un paquete fuera del país desde California?",
+      "top_cosine": 0.536,
+      "bm25": {
+        "recall": 1.0,
+        "precision": 0.2,
+        "rr": 1.0,
+        "first_hit": 1
+      },
+      "dense": {
+        "recall": 1.0,
+        "precision": 0.2,
+        "rr": 1.0,
+        "first_hit": 1
+      },
+      "hybrid": {
+        "recall": 1.0,
+        "precision": 0.2,
+        "rr": 1.0,
+        "first_hit": 1
+      }
+    },
+    {
+      "id": "q15",
+      "kind": "table",
+      "question": "¿Cuánto cuesta el metro cúbico al mes en Zaragoza?",
+      "top_cosine": 0.663,
+      "bm25": {
+        "recall": 1.0,
+        "precision": 0.2,
+        "rr": 1.0,
+        "first_hit": 1
+      },
+      "dense": {
+        "recall": 1.0,
+        "precision": 0.2,
+        "rr": 1.0,
+        "first_hit": 1
+      },
+      "hybrid": {
+        "recall": 1.0,
+        "precision": 0.2,
+        "rr": 1.0,
+        "first_hit": 1
+      }
+    },
+    {
+      "id": "q16",
+      "kind": "table",
+      "question": "Tarifa estándar de almacenamiento en Los Ángeles",
+      "top_cosine": 0.696,
+      "bm25": {
+        "recall": 1.0,
+        "precision": 0.2,
+        "rr": 0.5,
+        "first_hit": 2
+      },
+      "dense": {
+        "recall": 1.0,
+        "precision": 0.2,
+        "rr": 1.0,
+        "first_hit": 1
+      },
+      "hybrid": {
+        "recall": 1.0,
+        "precision": 0.2,
+        "rr": 1.0,
+        "first_hit": 1
+      }
+    },
+    {
+      "id": "q17",
+      "kind": "table",
+      "question": "¿Cuánto paga un producto nuevo durante su primer mes en el almacén de Los Ángeles?",
+      "top_cosine": 0.548,
+      "bm25": {
+        "recall": 1.0,
+        "precision": 0.2,
+        "rr": 1.0,
+        "first_hit": 1
+      },
+      "dense": {
+        "recall": 1.0,
+        "precision": 0.2,
+        "rr": 1.0,
+        "first_hit": 1
+      },
+      "hybrid": {
+        "recall": 1.0,
+        "precision": 0.2,
+        "rr": 1.0,
+        "first_hit": 1
+      }
+    },
+    {
+      "id": "q18",
+      "kind": "table",
+      "question": "¿Qué se cobra en Zaragoza por mercancía que lleva más de seis meses sin venderse?",
+      "top_cosine": 0.578,
+      "bm25": {
+        "recall": 1.0,
+        "precision": 0.2,
+        "rr": 1.0,
+        "first_hit": 1
+      },
+      "dense": {
+        "recall": 1.0,
+        "precision": 0.2,
+        "rr": 1.0,
+        "first_hit": 1
+      },
+      "hybrid": {
+        "recall": 1.0,
+        "precision": 0.2,
+        "rr": 1.0,
+        "first_hit": 1
+      }
+    },
+    {
+      "id": "q19",
+      "kind": "two_column",
+      "question": "¿Cuántos pedidos al mes tiene Luna Cosmetics?",
+      "top_cosine": 0.542,
+      "bm25": {
+        "recall": 1.0,
+        "precision": 0.2,
+        "rr": 1.0,
+        "first_hit": 1
+      },
+      "dense": {
+        "recall": 1.0,
+        "precision": 0.2,
+        "rr": 1.0,
+        "first_hit": 1
+      },
+      "hybrid": {
+        "recall": 1.0,
+        "precision": 0.2,
+        "rr": 1.0,
+        "first_hit": 1
+      }
+    },
+    {
+      "id": "q20",
+      "kind": "two_column",
+      "question": "¿Para cuándo quiere empezar el nuevo cliente de cosmética?",
+      "top_cosine": 0.426,
+      "bm25": {
+        "recall": 1.0,
+        "precision": 0.2,
+        "rr": 1.0,
+        "first_hit": 1
+      },
+      "dense": {
+        "recall": 1.0,
+        "precision": 0.2,
+        "rr": 0.5,
+        "first_hit": 2
+      },
+      "hybrid": {
+        "recall": 1.0,
+        "precision": 0.2,
+        "rr": 1.0,
+        "first_hit": 1
+      }
+    },
+    {
+      "id": "q21",
+      "kind": "two_column",
+      "question": "¿Quién aprueba la parte de logística inversa de una propuesta RFP?",
+      "top_cosine": 0.52,
+      "bm25": {
+        "recall": 1.0,
+        "precision": 0.2,
+        "rr": 1.0,
+        "first_hit": 1
+      },
+      "dense": {
+        "recall": 1.0,
+        "precision": 0.2,
+        "rr": 1.0,
+        "first_hit": 1
+      },
+      "hybrid": {
+        "recall": 1.0,
+        "precision": 0.2,
+        "rr": 1.0,
+        "first_hit": 1
+      }
+    },
+    {
+      "id": "q22",
+      "kind": "paraphrase",
+      "question": "¿Con quién negocio un descuento de almacenamiento para un cliente con 60 m³?",
+      "top_cosine": 0.652,
+      "bm25": {
+        "recall": 1.0,
+        "precision": 0.4,
+        "rr": 1.0,
+        "first_hit": 1
+      },
+      "dense": {
+        "recall": 1.0,
+        "precision": 0.4,
+        "rr": 1.0,
+        "first_hit": 1
+      },
+      "hybrid": {
+        "recall": 1.0,
+        "precision": 0.4,
+        "rr": 1.0,
+        "first_hit": 1
+      }
+    }
+  ]
+}
